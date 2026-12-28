@@ -1,0 +1,70 @@
+{
+  "dataset": "en16931-po-reconciliation-vectors",
+  "version": "1.0.0",
+  "syntheticOnly": true,
+  "totals": {
+    "sourceFiles": 9,
+    "parsedStructuredInvoices": 8,
+    "rejectedFiles": 1,
+    "currency": "EUR"
+  },
+  "cases": [
+    {
+      "files": ["Nordlicht-1060.xml", "Nordlicht-1055.pdf"],
+      "formats": ["UBL 2.1 Invoice (Peppol BIS 3.0)", "Hybrid PDF with embedded UN/CEFACT CII (factur-x.xml)"],
+      "supplier": "Nordlicht GmbH",
+      "po": "PO-1042",
+      "poLineRef": "010",
+      "availableNetBalance": "100.00",
+      "combinedNetInvoiced": "115.00",
+      "expectedFlag": "OVER",
+      "expectedExcess": "15.00",
+      "note": "Each partial invoice (60.00 and 55.00) looks below the 100.00 PO balance on its own, but combined across UBL + hybrid PDF they exceed the PO by 15.00 EUR."
+    },
+    {
+      "files": ["Nordlicht-copy.xml"],
+      "expectedFlag": "DUPLICATE_BYTES",
+      "note": "Exact byte duplicate of Nordlicht-1060.xml; must be excluded from cumulative PO totals so it does not inflate the excess."
+    },
+    {
+      "files": ["Morel-2048.xml"],
+      "formats": ["UN/CEFACT CII"],
+      "supplier": "Atelier Morel",
+      "po": "PO-0871",
+      "availableNetBalance": "84.00",
+      "netInvoiced": "84.00",
+      "expectedFlag": "MATCH"
+    },
+    {
+      "files": ["Alba-7003.xml"],
+      "supplier": "Alba Design",
+      "buyerRef_BT10": "DE-807",
+      "po_BT13": null,
+      "expectedFlag": "NO_PO",
+      "note": "Contains buyer routing reference BT-10 but no purchase order reference BT-13. Must NOT substitute BT-10 for BT-13."
+    },
+    {
+      "files": ["Kern-330.xml", "Kern-330-revision.xml"],
+      "supplier": "Kern KG",
+      "invoiceNumber": "KR-330",
+      "amounts": ["40.00", "48.00"],
+      "expectedFlag": "CONFLICT",
+      "note": "Same supplier and invoice number with conflicting net totals; must be quarantined for manual review rather than summed or silently overwritten."
+    },
+    {
+      "files": ["Delft-C09.xml"],
+      "formats": ["UBL 2.1 CreditNote (TypeCode 381)"],
+      "supplier": "Delft BV",
+      "po": "PO-226",
+      "poLineRef_BT132": null,
+      "directedNet": "-9.50",
+      "expectedFlags": ["HEADER", "NO_PO_LINE_OR_HEADER_ONLY"],
+      "note": "Positive credit note amount reduces net total once while keeping original amount visible; missing BT-132 limits matching to PO header."
+    },
+    {
+      "files": ["Paper-invoice.pdf"],
+      "expectedFlag": "REJECTED",
+      "note": "Ordinary PDF without embedded UBL/CII XML attachment; must remain visible on the Sources sheet rather than silently dropped."
+    }
+  ]
+}

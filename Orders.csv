@@ -1,0 +1,4 @@
+Supplier;PO Number;Line ID;Currency;Available Net Amount;Qty;Unit
+Nordlicht GmbH;PO-1042;010;EUR;100,00;2;C62
+Atelier Morel;PO-0871;010;EUR;84,00;1;C62
+Delft BV;PO-226;010;EUR;65,00;1;C62
