@@ -1,0 +1,13 @@
+<c:CrossIndustryInvoice xmlns:c="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:r="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:u="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100">
+<c:ExchangedDocumentContext><r:GuidelineSpecifiedDocumentContextParameter><r:ID>urn:cen.eu:en16931:2017</r:ID></r:GuidelineSpecifiedDocumentContextParameter></c:ExchangedDocumentContext>
+<c:ExchangedDocument><r:ID>INV-2048</r:ID><r:TypeCode>380</r:TypeCode><r:IssueDateTime><u:DateTimeString format="102">20261208</u:DateTimeString></r:IssueDateTime></c:ExchangedDocument>
+<c:SupplyChainTradeTransaction>
+<r:IncludedSupplyChainTradeLineItem><r:AssociatedDocumentLineDocument><r:LineID>001</r:LineID></r:AssociatedDocumentLineDocument>
+<r:SpecifiedTradeProduct><r:Name>Linen sample</r:Name></r:SpecifiedTradeProduct>
+<r:SpecifiedLineTradeAgreement><r:BuyerOrderReferencedDocument><r:LineID>010</r:LineID></r:BuyerOrderReferencedDocument></r:SpecifiedLineTradeAgreement>
+<r:SpecifiedLineTradeDelivery><r:BilledQuantity unitCode="C62">1</r:BilledQuantity></r:SpecifiedLineTradeDelivery>
+<r:SpecifiedLineTradeSettlement><r:SpecifiedTradeSettlementLineMonetarySummation><r:LineTotalAmount>84.00</r:LineTotalAmount></r:SpecifiedTradeSettlementLineMonetarySummation></r:SpecifiedLineTradeSettlement></r:IncludedSupplyChainTradeLineItem>
+<r:ApplicableHeaderTradeAgreement><r:BuyerReference>DE-807</r:BuyerReference><r:SellerTradeParty><r:Name>Atelier Morel</r:Name></r:SellerTradeParty><r:BuyerOrderReferencedDocument><r:IssuerAssignedID>PO-0871</r:IssuerAssignedID></r:BuyerOrderReferencedDocument></r:ApplicableHeaderTradeAgreement>
+<r:ApplicableHeaderTradeSettlement><r:InvoiceCurrencyCode>EUR</r:InvoiceCurrencyCode>
+<r:SpecifiedTradeSettlementHeaderMonetarySummation><r:TaxBasisTotalAmount>84.00</r:TaxBasisTotalAmount><r:TaxTotalAmount currencyID="EUR">0.00</r:TaxTotalAmount><r:GrandTotalAmount>84.00</r:GrandTotalAmount><r:TotalPrepaidAmount>0.00</r:TotalPrepaidAmount><r:RoundingAmount>0.00</r:RoundingAmount><r:DuePayableAmount>84.00</r:DuePayableAmount></r:SpecifiedTradeSettlementHeaderMonetarySummation>
+</r:ApplicableHeaderTradeSettlement></c:SupplyChainTradeTransaction></c:CrossIndustryInvoice>

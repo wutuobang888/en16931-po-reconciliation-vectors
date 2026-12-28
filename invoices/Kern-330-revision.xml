@@ -1,0 +1,9 @@
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:b="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:a="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2">
+<b:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:fdc:peppol.eu:2017:poacc:billing:3.0</b:CustomizationID>
+<b:ID>KR-330</b:ID><b:IssueDate>2026-12-08</b:IssueDate><b:InvoiceTypeCode>380</b:InvoiceTypeCode><b:DocumentCurrencyCode>EUR</b:DocumentCurrencyCode>
+<b:BuyerReference>DE-807</b:BuyerReference><a:OrderReference><b:ID>PO-903</b:ID></a:OrderReference>
+<a:AccountingSupplierParty><a:Party><a:PartyLegalEntity><b:RegistrationName>Kern KG</b:RegistrationName></a:PartyLegalEntity></a:Party></a:AccountingSupplierParty>
+<a:TaxTotal><b:TaxAmount currencyID="EUR">0.00</b:TaxAmount></a:TaxTotal>
+<a:LegalMonetaryTotal><b:TaxExclusiveAmount currencyID="EUR">48.00</b:TaxExclusiveAmount><b:TaxInclusiveAmount currencyID="EUR">48.00</b:TaxInclusiveAmount><b:PrepaidAmount currencyID="EUR">0.00</b:PrepaidAmount><b:PayableRoundingAmount currencyID="EUR">0.00</b:PayableRoundingAmount><b:PayableAmount currencyID="EUR">48.00</b:PayableAmount></a:LegalMonetaryTotal>
+<a:InvoiceLine><b:ID>001</b:ID><b:InvoicedQuantity unitCode="C62">1</b:InvoicedQuantity><b:LineExtensionAmount currencyID="EUR">48.00</b:LineExtensionAmount><a:OrderLineReference><b:LineID>010</b:LineID></a:OrderLineReference><a:Item><b:Name>Oak panels</b:Name></a:Item></a:InvoiceLine>
+</Invoice>
